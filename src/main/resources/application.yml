@@ -1,0 +1,16 @@
+server:
+    port: 8080
+
+
+spring:
+    application:
+        name: delta-copilot-svc
+
+
+openai:
+    base-url: https://api.openai.com/v1
+# Recomendado inyectar por variable de entorno o secreto (no commitear):
+    api-key: ${OPENAI_API_KEY:}
+# Modelo por defecto (ajústalo según tu contrato):
+    model: gpt-4o-mini
+    timeout-ms: 30000
